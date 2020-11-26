@@ -26,3 +26,6 @@ Este poder le ofrece al jugador una segunda oportunidad. Al ser activado, el jug
 ### Shield
 Este poder da resistencia al personaje que lo obtenga. Al utilizarse, el personaje no puede ser empujado por otros personajes hasta que se termine el efecto.
 ![](https://github.com/ChipsAchoy/SuperTreeBros/blob/master/images/power_icons/shield.png)
+
+
+El manejo de este proyeto en Azure DevOps se puede observar aquí:
