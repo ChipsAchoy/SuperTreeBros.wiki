@@ -15,3 +15,14 @@ Existen varios tipos de personajes en el juego, los cuales se pueden elegir por 
 
 ## Power-Ups
 Estos poderes aparecen en el juego de forma aleatoria. Los jugadores pueden recogerlos para ser más resistentes a los empujes o salvarse de una caída. Los poderes se detallan a continuación:
+### Force-Push
+Este poder incrementa la capacidad de empuje del personaje, lo cual ayuda a lanzar más fácilmente a los otros personajes.
+![](https://github.com/ChipsAchoy/SuperTreeBros/blob/master/images/power_icons/forcepush.png)
+
+### Jump
+Este poder le ofrece al jugador una segunda oportunidad. Al ser activado, el jugador obtiene un salto potenciado que se puede activar en el aire. Este puede salvar al jugador de una caída al vacío y devolverlo al juego.
+![](https://github.com/ChipsAchoy/SuperTreeBros/blob/master/images/power_icons/jump.png)
+
+### Shield
+Este poder da resistencia al personaje que lo obtenga. Al utilizarse, el personaje no puede ser empujado por otros personajes hasta que se termine el efecto.
+![](https://github.com/ChipsAchoy/SuperTreeBros/blob/master/images/power_icons/shield.png)
