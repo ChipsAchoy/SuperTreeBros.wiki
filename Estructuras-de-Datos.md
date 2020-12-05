@@ -1,4 +1,4 @@
-## Árboles Binarios
+## Árboles
 En Super Tree Bros, es necesario completar diversos eventos que ocurren durante la partida. Más específicamente, estos eventos son construir un árbol binario determinado. Esto es posible gracias a los tokens que caen hasta las plataformas, donde los jugadores pueden recogerlos para incrementar su puntuación. Estos tokens son de formas diferentes dependiendo de a cuál árbol pertenecen:
 
 * **Rombo** - BST             ![](https://github.com/ChipsAchoy/SuperTreeBros/blob/master/images/tokens/bst(diamond)/bst3.png)
