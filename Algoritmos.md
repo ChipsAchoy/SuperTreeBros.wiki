@@ -6,3 +6,6 @@ Este patrón de diseño se implementó en Super Tree Bros para manejar todas las
 
 ### Template Method
 Este patrón se utilizó para los árboles binarios, ya que estos tienen una parte parecida (imagen del token, momento de caída, colección del jugador, etc) entonces se implementa un template donde se coloca toda la información necesaria del árbol en cuestión.
+
+## Diagrama de Clases
+![](https://github.com/ChipsAchoy/SuperTreeBros/blob/master/SuperTreeBros/images/Diagrama%20de%20clases-%20Proyecto%202.png)
