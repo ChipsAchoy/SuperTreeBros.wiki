@@ -10,8 +10,38 @@ El patrón de diseño Singleton permite que una clase tenga una única instancia
         this.defineType(); 
     }
 
+    public static EventHandler getInstace(String type, int elems){
+        if (instance == null){
+            instance = new EventHandler(type, elems);
+            instance.won1 = false;
+            instance.won2 = false;
+        }
+            
+        else{
+            instance.elems = elems;
+            instance.type = type;
+            instance.won1 = false;
+            instance.won2 = false;
+            instance.defineType();
+        }
+        return instance;
+    }
+    
+
 ### Template Method
 Este es un patrón de diseño de comportamiento, en la superclase se define un esqueleto de un algoritmo y esto permite que las subclases sobrescriban diferentes pasos del algoritmo sin cambiar su estructura original. Este patrón se utilizó para los árboles binarios, ya que estos tienen una parte parecida (imagen del token, momento de caída, colección del jugador, etc) entonces se implementa un template donde se coloca toda la información necesaria del árbol en cuestión.
+
+    public abstract class BinaryTree {
+        protected Node root = null;
+        public abstract void append(int data);
+        protected abstract Node append(int data, Node current);
+            protected String getTree(Node initial){
+            String output = "";
+            if (this.root != null)
+                output = BinTreePrinter.printGetTree(this.root);
+            return output;
+        }
+    }
 
 ## Flujo del programa
 1. Primero para poder jugar se debe de prender el servidor en java.
