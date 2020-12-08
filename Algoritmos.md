@@ -3,6 +3,7 @@ Se utilizaron estos patrones de diseño en Super Tree Bros para poder simplifica
 
 ### Singleton
 El patrón de diseño Singleton permite que una clase tenga una única instancia y que proporcione un punto de acceso global a dicha instancia. Este patrón de diseño se implementó en Super Tree Bros para manejar todas las conexiones de sockets entre Java y Python. Con este método se simplifica y se entiende mucho mejor esta parte del código. El siguente es un ejemplo del Singleton que creamos:
+
     private EventHandler(String type, int elems){
         this.elems = elems;
         this.type = type;
