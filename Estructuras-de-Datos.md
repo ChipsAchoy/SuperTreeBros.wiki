@@ -10,7 +10,10 @@ Si el jugador recoge un token que no pertenece al árbol que se estaba armando, 
 
 ## Árboles binarios
 
-Este tipo de árboles se basan en una estructura en la cual cada nodo puede tener como máximo dos hijos, un hijo izquierdo y un hijo derecho. Esta definición simple de la estructura de datos puede complementarse con distintas "reglas" a la hora de incluir los nodos y rotaciones. 
+Este tipo de árboles se basan en una estructura en la cual cada nodo puede tener como máximo dos hijos, un hijo izquierdo y un hijo derecho. Esta definición simple de la estructura de datos puede complementarse con distintas "reglas" a la hora de incluir los nodos y rotaciones.
+
+![](https://github.com/ChipsAchoy/SuperTreeBros/blob/master/SuperTreeBros/images/Arbol-binario.png)
+
 ### Árbol BST
 
 Este tipo de árboles binarios consisten en la adición de una condición en la que todos los hijos izquierdos de los nodos deben de tener un valor asociado menor al de dicho nodo, mientras que para el caso de los hijos derechos siempre son mayores. La ventaja de este árbol es que las búsquedas se simplifican muchísimo, pero por esta condición el árbol tiende a desbalancearse según el orden en el que se inserten los datos.
