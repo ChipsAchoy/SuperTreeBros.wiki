@@ -59,4 +59,4 @@ Este poder da resistencia al personaje que lo obtenga. Al utilizarse, el persona
 ![](https://github.com/ChipsAchoy/SuperTreeBros/blob/master/images/power_icons/shield.png)
 
 
-El manejo de este proyeto en Azure DevOps se puede observar aquí:
+El manejo de este proyeto en Azure DevOps se puede observar aquí: https://dev.azure.com/ChipsAchoy/Super%20Tree%20Bros
